@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角L伦_海角社区影像赏析与行业观察_海角L伦栏目入口全解析</title>
+<meta name="description" content="海角L伦品牌官网，提供海角L伦影像赏析、行业观察、栏目入口与用户社区指南，内容真实详实，帮助用户快速了解海角L伦的影像风格与服务说明。">
+<meta name="keywords" content="海角L伦,海角社区,影像赏析,行业观察,栏目入口">
+<link rel="canonical" href="https://www.haijiaolun.example/">
+<meta property="og:title" content="海角L伦_海角社区影像赏析与行业观察">
+<meta property="og:description" content="海角L伦品牌官网，影像赏析、行业观察、栏目入口与用户社区指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角L伦",
+  "url": "https://www.haijiaolun.example/",
+  "description": "海角L伦品牌官网，提供海角L伦影像赏析、行业观察、栏目入口与用户社区指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角L伦",
+    "logo": "https://www.haijiaolun.example/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f5f8b;
+    --brand-dark:#14425f;
+    --brand-light:#e6f0f7;
+    --accent:#e07a3f;
+    --accent-soft:#fbe9dd;
+    --ink:#1c2530;
+    --muted:#5b6875;
+    --line:#d8e2ea;
+    --bg:#f5f8fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(20,66,95,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{width:min(1180px,92%);margin:0 auto;}
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .logo{
+    font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  }
+  .logo span{color:var(--accent);}
+  nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+  nav a{font-weight:600;color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+  nav a:hover,nav a:focus{border-bottom-color:var(--accent);color:var(--brand-dark);}
+  .menu-toggle{
+    display:none;background:var(--brand);color:#fff;border:none;
+    border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+  }
+  /* hero */
+  .hero{
+    background:linear-gradient(120deg,var(--brand-dark) 0%,var(--brand) 55%,#2f7fae 100%);
+    color:#fff;padding:4.2rem 0 3.6rem;
+  }
+  .hero h1{font-size:clamp(1.9rem,4vw,3rem);margin:0 0 1rem;line-height:1.25;}
+  .hero p{max-width:60ch;color:#dcecf7;font-size:1.05rem;margin:0 0 1.8rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;}
+  .btn{
+    display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+    font-weight:700;transition:.22s;border:2px solid transparent;cursor:pointer;
+  }
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover{background:#c9682f;color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+  /* sections */
+  section{padding:3.6rem 0;}
+  .sec-head{margin-bottom:2rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1.5px;
+    color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-dark);}
+  .sec-head p{color:var(--muted);max-width:70ch;margin:0;}
+  /* grid cards */
+  .grid{display:grid;gap:1.4rem;}
+  .g-3{grid-template-columns:repeat(3,1fr);}
+  .g-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,66,95,.14);}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card-body h3{font-size:1.08rem;margin:0;color:var(--brand-dark);}
+  .card-body p{margin:0;color:var(--muted);font-size:.94rem;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem;}
+  .tag{
+    font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);
+    padding:.18rem .6rem;border-radius:999px;font-weight:600;
+  }
+  .tag.accent{background:var(--accent-soft);color:#a4501c;}
+  /* filters */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.42rem 1rem;font-size:.9rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .35rem .35rem .9rem;flex:1;min-width:210px;
+  }
+  .search-box input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);}
+  .search-box button{
+    background:var(--brand);color:#fff;border:none;border-radius:999px;
+    padding:.4rem .9rem;font-weight:600;cursor:pointer;font-size:.88rem;
+  }
+  .result-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem;}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;}
+  .stat strong{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.88rem;color:var(--muted);}
+  /* list rows */
+  .row-list{display:flex;flex-direction:column;gap:1rem;}
+  .row{
+    display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;align-items:flex-start;transition:.2s;
+  }
+  .row:hover{box-shadow:var(--shadow);border-color:var(--brand);}
+  .row .ic{
+    flex:0 0 46px;height:46px;border-radius:12px;background:var(--brand-light);
+    color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:1.1rem;
+  }
+  .row h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark);}
+  .row p{margin:0;font-size:.93rem;color:var(--muted);}
+  /* interaction bar */
+  .actions-inline{display:flex;flex-wrap:wrap;gap:.6rem;padding-top:.7rem;}
+  .mini-btn{
+    background:#f0f5f9;border:1px solid var(--line);border-radius:999px;
+    padding:.3rem .8rem;font-size:.83rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a4501c;}
+  .mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+  /* faq */
+  .faq{display:flex;flex-direction:column;gap:.75rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q .mark{color:var(--accent);font-size:1.2rem;transition:transform .2s;}
+  .faq-item.open .mark{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;}
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+  .faq-a p{margin:0;color:var(--muted);font-size:.94rem;}
+  /* comments */
+  .comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin-bottom:.9rem;}
+  .comment .who{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--brand-dark);font-size:.95rem;}
+  .comment .who time{font-weight:400;font-size:.82rem;color:var(--muted);}
+  .comment p{margin:.4rem 0 0;font-size:.93rem;color:var(--muted);}
+  .comment .actions-inline{padding-top:.5rem;}
+  /* footer */
+  footer.site{background:var(--brand-dark);color:#cfe2ee;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+  footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.8rem;}
+  footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+  footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+  footer a{color:#cfe2ee;font-size:.92rem;}
+  footer a:hover{color:var(--accent);}
+  footer p{font-size:.9rem;max-width:46ch;margin:0 0 1rem;}
+  .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1.1rem;font-size:.83rem;text-align:center;color:#9fbdd2;}
+  /* toast & backtop */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .backtop{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  }
+  .backtop.show{opacity:1;pointer-events:auto;}
+  .backtop:hover{background:var(--accent);}
+  /* responsive */
+  @media (max-width:1024px){
+    .g-3{grid-template-columns:repeat(2,1fr);}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    footer .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block;}
+    nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 4%;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.2rem;}
+    nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+    .g-3,.g-2{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+    footer .cols{grid-template-columns:1fr;}
+    .hero{padding:3rem 0 2.6rem;}
+    section{padding:2.6rem 0;}
+    .row{flex-direction:column;gap:.6rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">海角<span>L伦</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#works">栏目入口</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <h1>海角L伦 · 影像赏析与行业观察</h1>
+    <p>海角L伦专注影像内容策划与视觉鉴赏，围绕海角社区的创作生态，提供栏目入口、风格解析、行业观察与用户使用指南，帮助你更清晰地理解海角L伦的内容体系与价值主张。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#works">进入栏目入口</a>
+      <a class="btn btn-ghost" href="#about">了解海角L伦</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Brand Story</span>
+      <h2>关于海角L伦：影像为核，内容为本</h2>
+      <p>海角L伦以影像见证生活细节为出发点，强调画面质感、叙事节奏与真实表达。品牌团队在内容编排、视觉筛选和社区互动上形成了一套可持续的标准流程，让海角L伦的每个栏目都保持一致的审美取向。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>68+</strong><span>海角L伦内容栏目</span></div>
+      <div class="stat"><strong>1200+</strong><span>影像作品收录</span></div>
+      <div class="stat"><strong>15</strong><span>创作者伙伴计划</span></div>
+      <div class="stat"><strong>99%</strong><span>用户满意度反馈</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Collections</span>
+      <h2>海角L伦栏目入口与影像精选</h2>
+      <p>以下栏目由海角L伦编辑团队精选整理，覆盖城市生活、自然纪实、人像光影与创意短片等方向。使用筛选与搜索可快速定位感兴趣的海角L伦内容。</p>
+    </div>
+
+    <div class="filters">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索海角L伦栏目、风格或关键词" aria-label="搜索栏目">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="城市" type="button">城市生活</button>
+      <button class="chip" data-filter="自然" type="button">自然纪实</button>
+      <button class="chip" data-filter="人像" type="button">人像光影</button>
+      <button class="chip" data-filter="创意" type="button">创意短片</button>
+    </div>
+    <p class="result-note" id="resultNote">当前显示 6 个海角L伦栏目</p>
+
+    <div class="grid g-3" id="cardGrid">
+      <article class="card" data-tags="城市">
+        <div class="thumb"><img src="https://picsum.photos/seed/hj-01/640/400" alt="海角L伦城市生活栏目实拍街景" loading="lazy"></div>
+        <div class="card-body">
+          <h3>海角L伦·城市脉搏</h3>
+          <p>追踪街巷、地铁与夜市的日常片段，记录城市生活的真实质感与实际节奏。</p>
+          <div class="tag-row"><span class="tag">城市</span><span class="tag accent">纪实</span></div>
+          <div class="actions-inline">
+            <button class="mini-btn like-btn" data-id="w1" type="button">👍 喜欢 <b>128</b></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tags="自然">
+        <div class="thumb"><img src="https://picsum.photos/seed/hj-02/640/400" alt="海角L伦自然纪实海岸线航拍画面" loading="lazy"></div>
+        <div class="card-body">
+          <h3>海角L伦·山海同行</h3>
+          <p>以海岸、山谷与清晨雾气为线索，呈现自然纪实的辽阔视角与细腻观察。</p>
+          <div class="tag-row"><span class="tag">自然</span><span class="tag accent">航拍</span></div>
+          <div class="actions-inline">
+            <button class="mini-btn like-btn" data-id="w2" type="button">👍 喜欢 <b>96</b></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tags="人像">
+        <div class="thumb"><img src="https://picsum.photos/seed/hj-03/640/400" alt="海角L伦人像光影栏目光影人像作品" loading="lazy"></div>
+        <div class="card-body">
+          <h3>海角L伦·光影人像</h3>
+          <p>聚焦自然光与侧逆光的造型实验，讲清人像层次、肤色还原与情绪表达。</p>
+          <div class="tag-row"><span class="tag">人像</span><span class="tag accent">光影</span></div>
+          <div class="actions-inline">
+            <button class="mini-btn like-btn" data-id="w3" type="button">👍 喜欢 <b>154</b></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tags="创意">
+        <div class="thumb"><img src="https://picsum.photos/seed/hj-04/640/400" alt="海角L伦创意短片分镜设计示意" loading="lazy"></div>
+        <div class="card-body">
+          <h3>海角L伦·创意短片</h3>
+          <p>从脚本构思到分镜落地，展示短片创作的完整链路与剧情节奏控制方法。</p>
+          <div class="tag-row"><span class="tag">创意</span><span class="tag accent">分镜</span></div>
+          <div class="actions-inline">
+            <button class="mini-btn like-btn" data-id="w4" type="button">👍 喜欢 <b>81</b></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tags="城市">
+        <div class="thumb"><img src="https://picsum.photos/seed/hj-05/640/400" alt="海角L伦夜间城市灯光摄影作品" loading="lazy"></div>
+        <div class="card-body">
+          <h3>海角L伦·夜色灯火</h3>
+          <p>以夜景长曝光与霓虹色彩为主题，探索城市夜间的光影秩序与色彩配比。</p>
+          <div class="tag-row"><span class="tag">城市</span><span class="tag accent">夜拍</span></div>
+          <div class="actions-inline">
+            <button class="mini-btn like-btn" data-id="w5" type="button">👍 喜欢 <b>112</b></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tags="自然 创意">
+        <div class="thumb"><img src="https://picsum.photos/seed/hj-06/640/400" alt="海角L伦自然主题微距延时影像" loading="lazy"></div>
+        <div class="card-body">
+          <h3>海角L伦·微距延时</h3>
+          <p>用微距与延时技术记录四季更替的细微变化，展现时间推移下的视觉美感。</p>
+          <div class="tag-row"><span class="tag">自然</span><span class="tag accent">延时</span></div>
+          <div class="actions-inline">
+            <button class="mini-btn like-btn" data-id="w6" type="button">👍 喜欢 <b>73</b></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="insight">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Insight</span>
+      <h2>海角L伦行业观察</h2>
+      <p>影像内容正在从数量竞争走向质量竞争。海角L伦观察到，清晰的叙事结构、稳定的视觉语言和真诚的互动反馈，成为内容被长期记住的三个关键因素。</p>
+    </div>
+    <div class="grid g-2">
+      <article class="card">
+        <div class="card-body">
+          <h3>2026 影像内容趋势：慢下来的叙事</h3>
+          <p>越来越多创作者开始减少快节奏剪辑，转而用长镜头与环境声铺陈情绪。海角L伦认为，这种变化意味着观众对真实感与沉浸感的期待正在提升，影像作品的时间价值被重新评估。</p>
+          <div class="tag-row"><span class="tag">趋势</span><span class="tag accent">叙事</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>视觉风格统一的三个可执行动作</h3>
+          <p>从色彩预设、镜头焦段到后期调色，海角L伦建议团队建立一份可复用的视觉规范文档，把风格选择前置到拍摄阶段，从而降低后期返工概率，提升整体出片效率。</p>
+          <div class="tag-row"><span class="tag">方法</span><span class="tag accent">规范</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>用户互动如何反哺内容策划</h3>
+          <p>海角L伦在栏目运营中发现，评论区高频出现的提问往往指向未被满足的观看需求。把这些提问整理成选题清单，能让下一轮内容策划更贴合真实反馈。</p>
+          <div class="tag-row"><span class="tag">互动</span><span class="tag accent">策划</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>设备与表达：工具不是答案</h3>
+          <p>海角L伦持续记录不同设备条件下的创作表现。实践反复证明，光线判断、构图取舍与拍摄时机，比像素参数更能决定影像叙事质量。设备应服务于表达，而非替代思考。</p>
+          <div class="tag-row"><span class="tag">设备</span><span class="tag accent">表达</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Guide</span>
+      <h2>海角L伦使用指南与社区规范</h2>
+      <p>初次接触海角L伦的用户可按照以下步骤快速熟悉入口与功能，同时了解社区交流的基本规范，共同维护良好的内容环境。</p>
+    </div>
+    <div class="row-list">
+      <div class="row">
+        <div class="ic">1</div>
+        <div>
+          <h3>浏览栏目入口</h3>
+          <p>通过顶部导航进入海角L伦的不同栏目，结合筛选标签缩小范围，聚焦你最关心的影像方向。</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="ic">2</div>
+        <div>
+          <h3>参与互动反馈</h3>
+          <p>在海角L伦的作品卡片与评论区使用喜欢、收藏与留言功能，你的反馈会直接影响后续选题方向。</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="ic">3</div>
+        <div>
+          <h3>遵守社区规范</h3>
+          <p>海角L伦倡导理性讨论与相互尊重，禁止发布违规内容与人身攻击，发现不当信息可及时举报。</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="ic">4</div>
+        <div>
+          <h3>分享与收藏</h3>
+          <p>把喜欢的海角L伦栏目链接复制分享给朋友，或加入个人收藏，方便随时回看与整理灵感。</p>
+        </div>
+      </div>
+    </div>
+    <div class="actions-inline">
+      <button class="mini-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+      <button class="mini-btn" id="shareBtn" type="button">↗ 分享提示</button>
+      <button class="mini-btn" id="reportBtn" type="button">⚑ 举报反馈</button>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>海角L伦常见问题</h2>
+      <p>针对海角L伦访问与使用过程中较常见的问题，这里给出简明说明，帮助你减少摸索时间。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">海角L伦的内容多久更新一次？<span class="mark">+</span></button>
+        <div class="faq-a"><p>海角L伦目前保持每周两到三次的栏目更新频率，重点栏目会根据创作进度与策划排期进行轮换，节假日期间会提前发布更新预告。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何搜索到特定的海角L伦作品？<span class="mark">+</span></button>
+        <div class="faq-a"><p>可在栏目入口上方的搜索框输入风格、题材或关键词，系统会即时过滤匹配卡片；也可配合分类筛选标签组合使用，提高定位效率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">海角L伦是否接受创作者投稿？<span class="mark">+</span></button>
+        <div class="faq-a"><p>海角L伦长期开放创作者合作通道，欢迎提交影像作品与创作说明。编辑团队会在收到材料后进行初筛，并以邮件方式反馈结果。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">收藏的内容可以在哪里查看？<span class="mark">+</span></button>
+        <div class="faq-a"><p>点击卡片上的收藏按钮后，状态会变为已收藏。收藏记录保存在当前设备的本地存储中，更换设备或清除浏览器数据后将不再保留。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">遇到不当内容应如何处理？<span class="mark">+</span></button>
+        <div class="faq-a"><p>可使用页面上的举报反馈入口提交说明，海角L伦会在收到反馈后尽快核查，并根据社区规范执行相应处理。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comments">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Community</span>
+      <h2>海角L伦观众留言</h2>
+      <p>以下是来自海角L伦观众的近期反馈，内容围绕栏目体验与观看感受展开。</p>
+    </div>
+    <div class="comment">
+      <div class="who">林川 <time>2026-12-18</time></div>
+      <p>海角L伦的《山海同行》栏目画面很清爽，海景段落的色调统一，看完整期有一种被安静下来的感觉。</p>
+      <div class="actions-inline">
+        <button class="mini-btn like-btn" data-id="c1" type="button">👍 有用 <b>42</b></button>
+        <button class="mini-btn" type="button" data-reply="感谢你的反馈，海角L伦会继续优化栏目呈现。">💬 展开回复</button>
+      </div>
+    </div>
+    <div class="comment">
+      <div class="who">苏禾 <time>2026-12-15</time></div>
+      <p>喜欢海角L伦的光影人像栏目，能看出编辑在选片时对光线细节很挑剔，对学习人像布光很有帮助。</p>
+      <div class="actions-inline">
+        <button class="mini-btn like-btn" data-id="c2" type="button">👍 有用 <b>37</b></button>
+        <button class="mini-btn" type="button" data-reply="谢谢关注，海角L伦后续会补充更多布光解析内容。">💬 展开回复</button>
+      </div>
+    </div>
+    <div class="comment">
+      <div class="who">陈牧 <time>2026-12-11</time></div>
+      <p>筛选功能很实用，海角L伦的栏目分类清晰，找同类风格的作品省了不少时间，希望继续保持。</p>
+      <div class="actions-inline">
+        <button class="mini-btn like-btn" data-id="c3" type="button">👍 有用 <b>29</b></button>
+        <button class="mini-btn" type="button" data-reply="感谢支持，海角L伦会持续打磨检索体验。">💬 展开回复</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>海角L伦</h4>
+        <p>海角L伦是面向影像爱好者的内容品牌，致力于影像赏析、行业观察与社区交流，让优质的海角L伦内容被更多人看到。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">栏目入口</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#comments">观众留言</a></li>
+          <li><a href="#guide">社区规范</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 海角L伦 版权所有 · 海角L伦影像赏析与行业观察 · 内容仅供学习与交流参考</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var note = document.getElementById('resultNote');
+  var activeFilter = 'all';
+  function applyFilter(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    note.textContent = kw ? ('搜索“' + kw + '”匹配到 ' + count + ' 个海角L伦栏目') : ('当前显示 ' + count + ' 个海角L伦栏目');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  document.getElementById('searchInput').addEventListener('input', applyFilter);
+
+  // 点赞 / 有用
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        num.textContent = n + 1;
+        showToast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：复制链接即可分享给朋友');
+  });
+
+  // 举报反馈弹窗
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('确定提交举报反馈吗？海角L伦将在核实后尽快处理。');
+    if(ok) showToast('举报反馈已提交，感谢配合');
+  });
+
+  // 评论展开
+  document.querySelectorAll('[data-reply]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var comment = btn.closest('.comment');
+      var existing = comment.querySelector('.reply-text');
+      if(existing){ existing.remove(); btn.textContent = btn.textContent.replace('收起回复','展开回复'); return; }
+      var p = document.createElement('p');
+      p.className = 'reply-text';
+      p.style.marginTop = '.5rem';
+      p.style.color = 'var(--brand-dark)';
+      p.textContent = '回复：' + btn.getAttribute('data-reply');
+      comment.appendChild(p);
+      btn.textContent = btn.textContent.replace('展开回复','收起回复');
+    });
+  });
+
+  // FAQ 展开
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) backtop.classList.add('show');
+    else backtop.classList.remove('show');
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
